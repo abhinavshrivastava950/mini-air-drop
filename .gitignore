@@ -1,0 +1,34 @@
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Rust
+/target/
+**/target/
+**/*.rs.bk
+Cargo.lock
+
+# Frontend / Node
+node_modules/
+frontend/node_modules/
+dist/
+build/
+coverage/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Soroban / artifacts
+*.wasm
+*.wasm.gz
+
+# Logs
+*.log
